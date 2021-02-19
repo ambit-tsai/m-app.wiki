@@ -3,7 +3,7 @@
 
 设置应用的相关参数
 ```javascript
-import { setAppOption } from 'm-app';
+import { setAppOption } from '@ambit_tsai/m-app';
 ```
 或者
 ```html
