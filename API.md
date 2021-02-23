@@ -22,6 +22,7 @@ interface MicroAppOption {
     shadowMode?: "closed" | "open";
     runtimePath?: string;
     fetchOption?: object;
+    beforeReady?: (win: Window) => void;
 }
 ```
 1. entry：入口 URL
@@ -29,6 +30,7 @@ interface MicroAppOption {
 1. shadowMode：方法 `attachShadow({ mode: ShadowMode })` 的配置参数，默认为 "closed"
 1. runtimePath：同源 `<iframe>` 的加载页面，默认为 `/js-runtime.html`
 1. fetchOption：加载入口页面时，方法 `fetch` 使用的参数
+1. beforeReady：在事件“MicroAppReady”派发前调用，可用于对 `<iframe>` 环境做自定义处理
 
 
 ### 元素 &lt;m-app&gt;
