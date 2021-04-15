@@ -23,6 +23,8 @@ interface MicroAppOption {
     runtimePath?: string;
     fetchOption?: object;
     beforeReady?: (win: Window) => void;
+    initialUrl?: string;
+    initialState?: any;
 }
 ```
 1. entry：入口 URL
@@ -31,6 +33,8 @@ interface MicroAppOption {
 1. runtimePath：同源 `<iframe>` 的加载页面，默认为 `/js-runtime.html`
 1. fetchOption：加载入口页面时，方法 `fetch` 使用的参数
 1. beforeReady：在事件“MicroAppReady”派发前调用，可用于对 `<iframe>` 环境做自定义处理
+1. initialUrl: 微应用初始化时所处的 URL，默认为基座应用的 URL
+1. initialState: 微应用初始化时 URL 相关的状态数据，默认与基座应用一样
 
 
 ### 元素 &lt;m-app&gt;
